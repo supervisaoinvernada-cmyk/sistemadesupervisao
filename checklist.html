@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist Viatura</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Checklist de Viatura</h2>
+
+    <form id="formChecklist">
+      <input type="date" name="data" required>
+      <input type="time" name="hora" required>
+      <input type="text" name="condutor" placeholder="Nome do Condutor">
+      <input type="text" name="placa" placeholder="Placa">
+      <input type="number" name="km_inicial" placeholder="Km Inicial">
+      <input type="text" name="combustivel" placeholder="Combustível">
+      <input type="text" name="pneus" placeholder="Verificação de Pneus">
+      <input type="text" name="portas" placeholder="Verificação de Portas">
+      <input type="text" name="capo" placeholder="Verificação de Capô">
+      <input type="text" name="traseira" placeholder="Verificação Traseira">
+      <input type="text" name="freio" placeholder="Freio">
+      <input type="text" name="agua" placeholder="Água de Arrefecimento">
+      <input type="text" name="oleo" placeholder="Óleo do Motor">
+      <input type="number" name="km_abastecimento" placeholder="Km de Abastecimento">
+      <input type="number" name="km_final" placeholder="Km Final">
+      <input type="time" name="hora_final">
+
+      <button type="button" onclick="gerarPDF('formChecklist')">Gerar PDF</button>
+      <button type="submit">Salvar</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
